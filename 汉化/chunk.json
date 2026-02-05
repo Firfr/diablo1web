@@ -1,0 +1,82 @@
+[
+  {
+    "原文": "You can use this tool to reduce the original MPQ to about half its size\\. It encodes sounds in MP3 format and uses better compression for regular files\\. To begin, click the button below or drop the MPQ onto the page\\.",
+    "翻译": "你可以使用此工具将原始 MPQ 文件压缩至大约原来的一半大小。它将音效编码为 MP3 格式，并对普通文件采用更高效的压缩方式。要开始，请点击下方按钮，或将 MPQ 文件拖放到本页面上。"
+  },
+  {
+    "原文": "\"Select MPQ\"",
+    "翻译": "\"选择 MPQ 文件\""
+  },
+  {
+    "原文": "Are you sure you want to delete",
+    "翻译": "你确定要删除吗？"
+  },
+  {
+    "原文": "\"Game\"",
+    "翻译": "\"游戏\""
+  },
+  {
+    "原文": "\"Start Retail\"",
+    "翻译": "\"启动完整版\""
+  },
+  {
+    "原文": "\"Start Shareware\"",
+    "翻译": "\"启动试玩版\""
+  },
+  {
+    "原文": "Please select an MPQ file\\. If you downloaded the installer from GoG, you will need to install it on PC and use the MPQ file from the installation folder\\.",
+    "翻译": "请选择一个 MPQ 文件。如果你是从 GOG 下载的安装程序，则需要先在电脑上安装游戏，并从安装目录中获取 MPQ 文件。"
+  },
+  {
+    "原文": "\"Upload Save\"",
+    "翻译": "\"上传存档\""
+  },
+  {
+    "原文": "\"Back\"",
+    "翻译": "\"返回\""
+  },
+  {
+    "原文": "\"Processing",
+    "翻译": "\"处理中"
+  },
+  {
+    "原文": "The following error has occurred:",
+    "翻译": "发生以下错误："
+  },
+  {
+    "原文": "Click to create an issue on GitHub",
+    "翻译": "点击此处前往 GitHub 提交问题"
+  },
+  {
+    "原文": "Download save file",
+    "翻译": "下载存档文件"
+  },
+  {
+    "原文": "\"Loading",
+    "翻译": "\"加载中"
+  },
+  {
+    "原文": "This is a web port of the original Diablo game, based on source code reconstructed by GalaXyHaXz and devilution team\\. The project page with information and links can be found over here",
+    "翻译": "这是《暗黑破坏神》原版游戏的网页移植版本，基于 GalaXyHaXz 与 devilution 团队重构的源代码。包含相关信息和链接的项目页面请见此处"
+  },
+  {
+    "原文": "If you own the original game, you can drop the original DIABDAT.MPQ onto this page or click the button below to start playing\\. The game can be purchased from",
+    "翻译": "如果你拥有原版游戏，可将原始的 DIABDAT.MPQ 文件拖放到本页面，或点击下方按钮开始游戏。该游戏可在此处购买："
+  },
+  {
+    "原文": "Click here to compress the MPQ, greatly reducing its size\\.",
+    "翻译": "点击此处压缩 MPQ 文件，大幅减小其体积。"
+  },
+  {
+    "原文": "Or you can play the shareware version for free \\(50MB download\\)\\.",
+    "翻译": "或者你可以免费游玩试玩版（下载大小约 50MB）。"
+  },
+  {
+    "原文": "\"Play Shareware\"",
+    "翻译": "\"开始试玩版\""
+  },
+  {
+    "原文": "\"Manage Saves\"",
+    "翻译": "\"管理存档\""
+  }
+]
